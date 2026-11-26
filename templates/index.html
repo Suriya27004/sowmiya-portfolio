@@ -1,0 +1,672 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sowmiya I | React Native Developer</title>
+
+    <meta name="description" content="Sowmiya I - React Native and React.js Developer with 4 years of experience in mobile and web application development.">
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="header">
+    <nav class="navbar container">
+
+        <a href="#home" class="logo">SOWMIYA<span>.</span></a>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <a href="#contact" class="nav-contact">
+            Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </nav>
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero section" id="home">
+
+    <div class="container hero-container">
+
+        <div class="hero-content">
+
+            <div class="available">
+                <span class="status-dot"></span>
+                OPEN TO OPPORTUNITIES
+            </div>
+
+            <p class="hero-intro">HELLO, I'M</p>
+
+            <h1>Sowmiya <span>I.</span></h1>
+
+            <h2>
+                React Native & <br>
+                <span>React.js Developer</span>
+            </h2>
+
+            <p class="hero-description">
+                Passionate mobile application developer with
+                4 years of experience creating modern,
+                scalable and user-friendly applications
+                for iOS, Android and Web.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="btn primary-btn">
+                    Explore My Work <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="{% static 'resume/resume.pdf' %}"
+                   download="resume.pdf"
+                   class="btn outline-btn">
+                    <i class="fa-solid fa-download"></i>
+                    Download CV
+                </a>
+
+            </div>
+
+            <div class="hero-social">
+
+                <a href="https://www.linkedin.com/in/sowmiya-i-643751279/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a href="https://github.com/sowmiyaAppDeveloper" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="mailto:sowmiyai156@gmail.com" aria-label="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROFILE IMAGE -->
+        <div class="hero-visual">
+
+            <div class="profile-ring">
+                <div class="profile-inner">
+
+                    <img
+                        src="{% static 'images/profile.jpg' %}"
+                        alt="Sowmiya Profile"
+                        class="profile-image"
+                    >
+
+                </div>
+            </div>
+
+            <div class="floating-tech tech-one">
+                <i class="fa-brands fa-react"></i> React Native
+            </div>
+
+            <div class="floating-tech tech-two">
+                <i class="fa-brands fa-js"></i> JavaScript
+            </div>
+
+            <div class="hero-decoration"></div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-bottom container">
+        <span>SCROLL TO EXPLORE</span>
+        <i class="fa-solid fa-arrow-down"></i>
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section class="section about-section" id="about">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">GET TO KNOW ME</span>
+            <h2>About <span>Me</span></h2>
+            <p>A little introduction about my professional journey.</p>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-card">
+
+                <span class="about-icon">
+                    <i class="fa-solid fa-code"></i>
+                </span>
+
+                <h3>Building Digital Experiences</h3>
+
+                <p>
+                    React Native developer with 4 years of experience
+                    building production-grade iOS and Android
+                    applications across banking, fintech, healthcare,
+                    asset management and waste management.
+                </p>
+
+                <p>
+                    Experienced in mobile development, React.js,
+                    API integration, Firebase, payment gateways
+                    and AI API integration.
+                </p>
+
+            </div>
+
+            <div class="about-info">
+
+                <div class="info-item">
+                    <span>Name</span>
+                    <strong>Sowmiya I</strong>
+                </div>
+
+                <div class="info-item">
+                    <span>Profession</span>
+                    <strong>React Native Developer</strong>
+                </div>
+
+                <div class="info-item">
+                    <span>Experience</span>
+                    <strong>4 Years</strong>
+                </div>
+
+                <div class="info-item">
+                    <span>Location</span>
+                    <strong>Chennai, India</strong>
+                </div>
+
+                <div class="info-item">
+                    <span>Email</span>
+                    <strong>sowmiyai156@gmail.com</strong>
+                </div>
+
+                <div class="info-item">
+                    <span>Work Preference</span>
+                    <strong>Remote / Relocation</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+<section class="section skills-section" id="skills">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">MY EXPERTISE</span>
+            <h2>Technical <span>Skills</span></h2>
+            <p>Technologies and tools I work with.</p>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <span class="skill-icon"><i class="fa-brands fa-react"></i></span>
+                <h3>React Native</h3>
+                <p>Cross-platform mobile applications for iOS and Android.</p>
+                <span class="skill-tag">Mobile Development</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon"><i class="fa-brands fa-react"></i></span>
+                <h3>React.js</h3>
+                <p>Responsive and data-driven web application development.</p>
+                <span class="skill-tag">Frontend</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon"><i class="fa-brands fa-js"></i></span>
+                <h3>JavaScript</h3>
+                <p>Modern JavaScript ES6+ application development.</p>
+                <span class="skill-tag">Programming</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon"><i class="fa-solid fa-code"></i></span>
+                <h3>TypeScript</h3>
+                <p>Type-safe and maintainable application development.</p>
+                <span class="skill-tag">Programming</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon"><i class="fa-solid fa-layer-group"></i></span>
+                <h3>Redux</h3>
+                <p>Application state management using Redux and Redux Thunk.</p>
+                <span class="skill-tag">State Management</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon"><i class="fa-solid fa-database"></i></span>
+                <h3>Node.js & MongoDB</h3>
+                <p>Backend technologies and database integration.</p>
+                <span class="skill-tag">Backend</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon"><i class="fa-solid fa-fire"></i></span>
+                <h3>Firebase</h3>
+                <p>Firebase services and push notification integration.</p>
+                <span class="skill-tag">Cloud Services</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon"><i class="fa-solid fa-plug"></i></span>
+                <h3>REST APIs</h3>
+                <p>API integration and structured error handling.</p>
+                <span class="skill-tag">Integration</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon"><i class="fa-brands fa-html5"></i></span>
+                <h3>HTML & CSS</h3>
+                <p>Responsive interfaces and modern UI development.</p>
+                <span class="skill-tag">Web Development</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon"><i class="fa-brands fa-git-alt"></i></span>
+                <h3>Git</h3>
+                <p>Version control and collaborative development.</p>
+                <span class="skill-tag">Tools</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon"><i class="fa-solid fa-map-location-dot"></i></span>
+                <h3>Google Maps API</h3>
+                <p>Location features and map integration.</p>
+                <span class="skill-tag">API Integration</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon"><i class="fa-solid fa-credit-card"></i></span>
+                <h3>Razorpay</h3>
+                <p>Payment gateway and checkout flow integration.</p>
+                <span class="skill-tag">Payments</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EXPERIENCE SECTION -->
+<section class="section experience-section" id="experience">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">MY JOURNEY</span>
+            <h2>Work <span>Experience</span></h2>
+            <p>My professional career and development journey.</p>
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <div class="timeline-date">DEC 2025 – PRESENT</div>
+
+                <div class="timeline-content">
+
+                    <span class="company-label">CURRENT POSITION</span>
+
+                    <h3>React Native Developer</h3>
+
+                    <h4>Clayfin Technologies · Chennai</h4>
+
+                    <ul>
+                        <li>Build and maintain production banking applications for ESAF and Jana.</li>
+                        <li>Deliver feature enhancements and production fixes.</li>
+                        <li>Integrate Razorpay payment gateway for secure in-app payments.</li>
+                        <li>Coordinate team tasks and work with QA and backend teams.</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-date">FEB 2025 – DEC 2025</div>
+
+                <div class="timeline-content">
+
+                    <h3>React Native Mobile Application Developer</h3>
+
+                    <h4>Factana Computing Pvt Ltd · Chennai</h4>
+
+                    <ul>
+                        <li>Handled mobile development from UI design to production deployment.</li>
+                        <li>Implemented GPS camera capture, QR scanning and PDF generation.</li>
+                        <li>Developed a React.js web application for waste tracking.</li>
+                        <li>Integrated AI APIs and built interactive charts.</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-date">NOV 2022 – FEB 2025</div>
+
+                <div class="timeline-content">
+
+                    <h3>React Native Junior Associate Software Engineer</h3>
+
+                    <h4>Betamonks Technology · Chennai</h4>
+
+                    <ul>
+                        <li>Developed cross-platform iOS and Android applications.</li>
+                        <li>Integrated Firebase push notifications.</li>
+                        <li>Managed application state using Redux Thunk.</li>
+                        <li>Worked with teams to diagnose and fix production bugs.</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+<section class="section projects-section" id="projects">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">MY WORK</span>
+            <h2>Featured <span>Projects</span></h2>
+            <p>Selected applications from my professional experience.</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <article class="project-card">
+
+                <div class="project-top">
+                    <span>01 / MOBILE + WEB</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+
+                <div class="project-symbol">
+                    <i class="fa-solid fa-recycle"></i>
+                </div>
+
+                <h3>Wise Waste Management</h3>
+
+                <p>
+                    MIS and Traceability Platform featuring GPS-tagged
+                    photo capture, PDF reports, charts, attendance
+                    tracking, document uploads and offline handling.
+                </p>
+
+                <div class="project-tags">
+                    <span>React Native</span>
+                    <span>React.js</span>
+                    <span>APIs</span>
+                </div>
+
+            </article>
+
+
+            <article class="project-card">
+
+                <div class="project-top">
+                    <span>02 / MOBILE APP</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+
+                <div class="project-symbol">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                </div>
+
+                <h3>CMMS</h3>
+
+                <p>
+                    Computerized Maintenance Management System
+                    featuring QR scanning, AI-powered voice dictation,
+                    audio and video uploads and push notifications.
+                </p>
+
+                <div class="project-tags">
+                    <span>React Native</span>
+                    <span>OneSignal</span>
+                    <span>AI</span>
+                </div>
+
+            </article>
+
+
+            <article class="project-card">
+
+                <div class="project-top">
+                    <span>03 / MOBILE APP</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+
+                <div class="project-symbol">
+                    <i class="fa-solid fa-house"></i>
+                </div>
+
+                <h3>MJ Roofing</h3>
+
+                <p>
+                    Field inspection application with dynamic forms,
+                    reporting tools, REST API authentication,
+                    job assignment and structured data capture.
+                </p>
+
+                <div class="project-tags">
+                    <span>React Native</span>
+                    <span>REST APIs</span>
+                </div>
+
+            </article>
+
+
+            <article class="project-card">
+
+                <div class="project-top">
+                    <span>04 / HEALTHCARE</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+
+                <div class="project-symbol">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+
+                <h3>Aarthi Scans and Labs</h3>
+
+                <p>
+                    Diagnostics booking application with lab test
+                    booking, home sample collection, health locker,
+                    scheduling and Google Maps integration.
+                </p>
+
+                <div class="project-tags">
+                    <span>React Native</span>
+                    <span>Firebase</span>
+                    <span>Google Maps</span>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION SECTION -->
+<section class="section education-section" id="education">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">ACADEMIC BACKGROUND</span>
+            <h2>My <span>Education</span></h2>
+        </div>
+
+        <div class="education-grid">
+
+            <div class="education-card">
+
+                <div class="education-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <span>2024 – 2026</span>
+
+                <h3>Master of Computer Applications</h3>
+
+                <p>University of Madras</p>
+
+            </div>
+
+            <div class="education-card">
+
+                <div class="education-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <span>2019 – 2022</span>
+
+                <h3>Bachelor of Information Technology</h3>
+
+                <p>Kamadhenu Arts and Science College</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section class="section contact-section" id="contact">
+
+    <div class="container">
+
+        <div class="contact-box">
+
+            <span class="section-label">GET IN TOUCH</span>
+
+            <h2>Let's Work <span>Together</span></h2>
+
+            <p>
+                Interested in working together or have an opportunity?
+                Feel free to connect with me.
+            </p>
+
+            <a href="mailto:sowmiyai156@gmail.com" class="btn primary-btn">
+                Send Me an Email <i class="fa-solid fa-paper-plane"></i>
+            </a>
+
+            <div class="contact-details">
+
+                <a href="mailto:sowmiyai156@gmail.com">
+                    <i class="fa-solid fa-envelope"></i>
+                    sowmiyai156@gmail.com
+                </a>
+
+                <a href="tel:+917604809325">
+                    <i class="fa-solid fa-phone"></i>
+                    +91 76048 09325
+                </a>
+
+            </div>
+
+            <div class="contact-social">
+
+                <a href="https://www.linkedin.com/in/sowmiya-i-643751279/" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+                </a>
+
+                <a href="https://github.com/sowmiyaAppDeveloper" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github"></i> GitHub
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <a href="#home" class="logo">SOWMIYA<span>.</span></a>
+
+        <p>© 2026 Sowmiya I. All Rights Reserved.</p>
+
+        <a href="#home" class="back-top">
+            Back to Top <i class="fa-solid fa-arrow-up"></i>
+        </a>
+
+    </div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script src="{% static 'js/script.js' %}"></script>
+
+</body>
+</html>
