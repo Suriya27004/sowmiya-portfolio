@@ -1,4 +1,3 @@
-
 /* =====================================
    GLOBAL SETTINGS
 ===================================== */
@@ -11,18 +10,22 @@
 }
 
 :root {
-    --bg: #090D18;
-    --bg-light: #101827;
-    --card: #172235;
-    --card-hover: #1E3047;
+    --bg: #0B0816;
+    --bg-light: #120E22;
+    --card: #1A1430;
+    --card-hover: #241B42;
+    --border: #2E2550;
 
-    /* BLUE */
-    --orange: #3B82F6;
-    --orange-light: #60A5FA;
+    /* PURPLE NEON */
+    --primary: #A855F7;
+    --primary-light: #C084FC;
+    --primary-dark: #7C3AED;
+    --glow: rgba(168, 85, 247, 0.55);
+    --glow-soft: rgba(168, 85, 247, 0.15);
+    --glow-border: rgba(168, 85, 247, 0.3);
 
-    /* GREEN */
     --white: #ffffff;
-    --text: #6EE7B7;
+    --muted: #A8A3C0;
 }
 
 body {
@@ -62,7 +65,7 @@ section {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background: rgba(9,9,9,0.94);
+    background: rgba(11, 8, 22, 0.94);
     backdrop-filter: blur(15px);
     border-bottom: 1px solid var(--border);
 }
@@ -81,7 +84,8 @@ section {
 }
 
 .logo span {
-    color: var(--orange);
+    color: var(--primary);
+    text-shadow: 0 0 12px var(--glow);
 }
 
 .nav-links {
@@ -91,7 +95,7 @@ section {
 }
 
 .nav-links a {
-    color: #c3c3c3;
+    color: #c9c4de;
     font-size: 12px;
     font-weight: 500;
     transition: .3s;
@@ -99,22 +103,25 @@ section {
 
 .nav-links a:hover,
 .nav-links a.active {
-    color: var(--orange);
+    color: var(--primary-light);
+    text-shadow: 0 0 10px var(--glow);
 }
 
 .nav-contact {
-    background: var(--orange);
-    color: #111;
+    background: var(--primary);
+    color: #fff;
     padding: 11px 17px;
     border-radius: 5px;
     font-size: 12px;
     font-weight: 700;
     transition: .3s;
+    box-shadow: 0 0 15px var(--glow-soft);
 }
 
 .nav-contact:hover {
-    background: var(--orange-light);
+    background: var(--primary-light);
     transform: translateY(-3px);
+    box-shadow: 0 0 25px var(--glow);
 }
 
 .menu-btn {
@@ -134,7 +141,7 @@ section {
     min-height: 680px;
     padding: 90px 0 45px;
     background:
-        radial-gradient(circle at 85% 40%, #612b111c, transparent 30%),
+        radial-gradient(circle at 85% 40%, rgba(168, 85, 247, 0.16), transparent 35%),
         var(--bg);
     position: relative;
 }
@@ -154,10 +161,10 @@ section {
     display: inline-flex;
     align-items: center;
     gap: 9px;
-    border: 1px solid #ff76284c;
+    border: 1px solid var(--glow-border);
     padding: 9px 14px;
     border-radius: 30px;
-    color: var(--orange);
+    color: var(--primary-light);
     font-size: 10px;
     letter-spacing: 1px;
     margin-bottom: 30px;
@@ -166,13 +173,13 @@ section {
 .status-dot {
     width: 8px;
     height: 8px;
-    background: var(--orange);
+    background: var(--primary);
     border-radius: 50%;
-    box-shadow: 0 0 12px var(--orange);
+    box-shadow: 0 0 12px var(--primary);
 }
 
 .hero-intro {
-    color: var(--orange);
+    color: var(--primary-light);
     letter-spacing: 5px;
     font-size: 13px;
     font-weight: 600;
@@ -189,7 +196,8 @@ section {
 .hero h2 span,
 .section-heading h2 span,
 .contact-box h2 span {
-    color: var(--orange);
+    color: var(--primary);
+    text-shadow: 0 0 20px var(--glow);
 }
 
 .hero h2 {
@@ -224,25 +232,26 @@ section {
 }
 
 .primary-btn {
-    background: var(--orange);
-    color: #111;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: #fff;
+    box-shadow: 0 0 20px var(--glow-soft);
 }
 
 .primary-btn:hover {
-    background: var(--orange-light);
     transform: translateY(-4px);
-    box-shadow: 0 10px 30px #ff762833;
+    box-shadow: 0 0 30px var(--glow), 0 10px 30px rgba(124, 58, 237, 0.4);
 }
 
 .outline-btn {
-    border: 1px solid #555;
+    border: 1px solid #4a4268;
     color: white;
 }
 
 .outline-btn:hover {
-    border-color: var(--orange);
-    color: var(--orange);
+    border-color: var(--primary);
+    color: var(--primary-light);
     transform: translateY(-4px);
+    box-shadow: 0 0 20px var(--glow-soft);
 }
 
 .hero-social {
@@ -256,19 +265,22 @@ section {
     height: 40px;
     display: grid;
     place-items: center;
-    background: #1b1b1b;
-    border: 1px solid #333;
+    background: #1b1530;
+    border: 1px solid #3a3160;
     border-radius: 50%;
     transition: .3s;
 }
 
 .hero-social a:hover {
-    background: var(--orange);
-    color: #111;
+    background: var(--primary);
+    color: #fff;
     transform: translateY(-5px);
+    box-shadow: 0 0 20px var(--glow);
 }
 
-/* HERO IMAGE */
+/* =====================================
+   HERO IMAGE
+===================================== */
 
 .hero-visual {
     position: relative;
@@ -282,53 +294,82 @@ section {
 .profile-ring {
     width: 310px;
     height: 310px;
+    aspect-ratio: 1 / 1;
     padding: 10px;
     border-radius: 50%;
-    background: linear-gradient(135deg, var(--orange), #692700, #1b1b1b);
-    box-shadow: 0 0 70px #ff762826;
+    background: linear-gradient(135deg, var(--primary), #4C1D95, #1b1530);
+    box-shadow: 0 0 70px var(--glow-soft);
     animation: float 5s ease-in-out infinite;
+    transition: box-shadow .4s ease;
+}
+
+/* Hover-la neon glow */
+.profile-ring:hover {
+    box-shadow:
+        0 0 15px var(--primary),
+        0 0 40px var(--glow),
+        0 0 90px rgba(168, 85, 247, 0.35);
 }
 
 .profile-inner {
+    position: relative;
     width: 100%;
     height: 100%;
     border-radius: 50%;
-    background: #1a1a1a;
+    background: #1a1530;
     overflow: hidden;
     display: grid;
     place-items: center;
 }
 
-.profile-inner img {
+.profile-inner .profile-image {
+    display: block;
     width: 100%;
     height: 100%;
+    border-radius: 50%;
     object-fit: cover;
+    object-position: center 20%;
+    border: none;
+}
+
+/* Mouse-a follow panra neon light */
+.profile-inner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        circle 150px at var(--x, 50%) var(--y, 50%),
+        rgba(168, 85, 247, 0.55),
+        transparent 70%
+    );
+    opacity: 0;
+    transition: opacity .3s ease;
+    pointer-events: none;
+    mix-blend-mode: screen;
+}
+
+.profile-ring:hover .profile-inner::after {
+    opacity: 1;
 }
 
 .profile-fallback {
     display: none;
-    width: 100%;
-    height: 100%;
-    place-items: center;
-    font-size: 90px;
-    font-weight: 800;
-    color: var(--orange);
 }
 
 .floating-tech {
     position: absolute;
-    background: #202020;
-    border: 1px solid #444;
+    background: #1d1735;
+    border: 1px solid var(--glow-border);
     padding: 14px 17px;
     border-radius: 7px;
     color: white;
     font-size: 12px;
-    box-shadow: 0 10px 30px #000;
+    box-shadow: 0 10px 30px #000, 0 0 15px var(--glow-soft);
     z-index: 2;
 }
 
 .floating-tech i {
-    color: var(--orange);
+    color: var(--primary-light);
     margin-right: 8px;
 }
 
@@ -346,7 +387,7 @@ section {
     position: absolute;
     width: 370px;
     height: 370px;
-    border: 1px dashed #ff76284d;
+    border: 1px dashed var(--glow-border);
     border-radius: 50%;
     animation: rotate 30s linear infinite;
 }
@@ -356,14 +397,14 @@ section {
     justify-content: center;
     gap: 12px;
     align-items: center;
-    color: #777;
+    color: #837da0;
     font-size: 10px;
     letter-spacing: 3px;
     margin-top: 50px;
 }
 
 .hero-bottom i {
-    color: var(--orange);
+    color: var(--primary-light);
 }
 
 /* =====================================
@@ -376,7 +417,7 @@ section {
 }
 
 .section-label {
-    color: var(--orange);
+    color: var(--primary-light);
     font-size: 11px;
     letter-spacing: 4px;
     font-weight: 600;
@@ -415,7 +456,7 @@ section {
 }
 
 .about-card {
-    border-top: 3px solid var(--orange);
+    border-top: 3px solid var(--primary);
 }
 
 .about-icon {
@@ -423,8 +464,8 @@ section {
     height: 55px;
     display: grid;
     place-items: center;
-    background: #ff76281b;
-    color: var(--orange);
+    background: var(--glow-soft);
+    color: var(--primary-light);
     font-size: 23px;
     border-radius: 10px;
     margin-bottom: 22px;
@@ -448,7 +489,7 @@ section {
     align-items: center;
     gap: 15px;
     padding: 17px 0;
-    border-bottom: 1px solid #333;
+    border-bottom: 1px solid var(--border);
 }
 
 .info-item:last-child {
@@ -496,7 +537,8 @@ section {
     left: 0;
     height: 2px;
     width: 0;
-    background: var(--orange);
+    background: var(--primary);
+    box-shadow: 0 0 10px var(--primary);
     transition: .4s;
 }
 
@@ -506,9 +548,9 @@ section {
 
 .skill-card:hover {
     transform: translateY(-8px);
-    border-color: #ff762866;
+    border-color: var(--glow-border);
     background: var(--card-hover);
-    box-shadow: 0 15px 35px #0006;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4), 0 0 25px var(--glow-soft);
 }
 
 .skill-icon {
@@ -517,8 +559,8 @@ section {
     display: grid;
     place-items: center;
     border-radius: 9px;
-    background: #ff76281c;
-    color: var(--orange);
+    background: var(--glow-soft);
+    color: var(--primary-light);
     font-size: 23px;
     margin-bottom: 20px;
 }
@@ -539,8 +581,8 @@ section {
     display: inline-block;
     margin-top: 20px;
     padding: 6px 11px;
-    color: var(--orange);
-    background: #ff762814;
+    color: var(--primary-light);
+    background: var(--glow-soft);
     border-radius: 4px;
     font-size: 10px;
 }
@@ -567,7 +609,7 @@ section {
     top: 0;
     bottom: 0;
     width: 2px;
-    background: linear-gradient(var(--orange), #6c2b0a);
+    background: linear-gradient(var(--primary), #3b1a75);
 }
 
 .timeline-item {
@@ -581,8 +623,9 @@ section {
 }
 
 .timeline-item:hover {
-    border-color: #ff762866;
+    border-color: var(--glow-border);
     transform: translateX(5px);
+    box-shadow: 0 0 25px var(--glow-soft);
 }
 
 .timeline-item::before {
@@ -593,13 +636,13 @@ section {
     width: 12px;
     height: 12px;
     border: 3px solid var(--bg-light);
-    background: var(--orange);
+    background: var(--primary);
     border-radius: 50%;
-    box-shadow: 0 0 15px var(--orange);
+    box-shadow: 0 0 15px var(--primary);
 }
 
 .timeline-date {
-    color: var(--orange);
+    color: var(--primary-light);
     font-size: 11px;
     letter-spacing: 2px;
     font-weight: 600;
@@ -608,7 +651,7 @@ section {
 
 .company-label {
     display: inline-block;
-    color: var(--orange);
+    color: var(--primary-light);
     font-size: 9px;
     letter-spacing: 2px;
     margin-bottom: 10px;
@@ -620,7 +663,7 @@ section {
 }
 
 .timeline-content h4 {
-    color: #ccc;
+    color: #d4cfe8;
     font-size: 13px;
     font-weight: 500;
     margin-bottom: 18px;
@@ -666,7 +709,7 @@ section {
     position: absolute;
     width: 150px;
     height: 150px;
-    background: #ff76280d;
+    background: rgba(168, 85, 247, 0.07);
     border-radius: 50%;
     right: -80px;
     bottom: -80px;
@@ -679,14 +722,14 @@ section {
 
 .project-card:hover {
     transform: translateY(-7px);
-    border-color: var(--orange);
-    box-shadow: 0 15px 40px #0007;
+    border-color: var(--primary);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.45), 0 0 30px var(--glow-soft);
 }
 
 .project-top {
     display: flex;
     justify-content: space-between;
-    color: var(--orange);
+    color: var(--primary-light);
     font-size: 10px;
     letter-spacing: 2px;
 }
@@ -700,8 +743,8 @@ section {
     height: 65px;
     display: grid;
     place-items: center;
-    background: #ff76281b;
-    color: var(--orange);
+    background: var(--glow-soft);
+    color: var(--primary-light);
     border-radius: 12px;
     font-size: 28px;
     margin: 28px 0 22px;
@@ -728,9 +771,9 @@ section {
 
 .project-tags span {
     font-size: 10px;
-    color: var(--orange);
-    background: #ff762814;
-    border: 1px solid #ff762833;
+    color: var(--primary-light);
+    background: var(--glow-soft);
+    border: 1px solid var(--glow-border);
     padding: 7px 11px;
     border-radius: 4px;
 }
@@ -752,7 +795,7 @@ section {
 .education-card {
     background: var(--card);
     border: 1px solid var(--border);
-    border-left: 3px solid var(--orange);
+    border-left: 3px solid var(--primary);
     border-radius: 10px;
     padding: 32px;
     transition: .3s;
@@ -760,17 +803,18 @@ section {
 
 .education-card:hover {
     transform: translateY(-7px);
-    border-color: var(--orange);
+    border-color: var(--primary);
+    box-shadow: 0 0 25px var(--glow-soft);
 }
 
 .education-icon {
     font-size: 28px;
-    color: var(--orange);
+    color: var(--primary-light);
     margin-bottom: 22px;
 }
 
 .education-card span {
-    color: var(--orange);
+    color: var(--primary-light);
     font-size: 11px;
 }
 
@@ -790,7 +834,7 @@ section {
 
 .contact-section {
     background:
-        radial-gradient(circle at 50% 50%, #ff76281a, transparent 55%),
+        radial-gradient(circle at 50% 50%, rgba(168, 85, 247, 0.12), transparent 55%),
         var(--bg);
     text-align: center;
 }
@@ -799,9 +843,10 @@ section {
     max-width: 800px;
     margin: auto;
     padding: 65px 30px;
-    background: #141414;
-    border: 1px solid #ff762833;
+    background: #140f28;
+    border: 1px solid var(--glow-border);
     border-radius: 15px;
+    box-shadow: 0 0 40px var(--glow-soft);
 }
 
 .contact-box h2 {
@@ -827,17 +872,17 @@ section {
 
 .contact-details a {
     font-size: 12px;
-    color: #ccc;
+    color: #d4cfe8;
     transition: .3s;
 }
 
 .contact-details a i {
-    color: var(--orange);
+    color: var(--primary-light);
     margin-right: 8px;
 }
 
 .contact-details a:hover {
-    color: var(--orange);
+    color: var(--primary-light);
 }
 
 .contact-social {
@@ -849,16 +894,17 @@ section {
 
 .contact-social a {
     padding: 10px 18px;
-    background: #222;
-    border: 1px solid #444;
+    background: #1d1735;
+    border: 1px solid #3a3160;
     border-radius: 5px;
     font-size: 11px;
     transition: .3s;
 }
 
 .contact-social a:hover {
-    border-color: var(--orange);
-    color: var(--orange);
+    border-color: var(--primary);
+    color: var(--primary-light);
+    box-shadow: 0 0 15px var(--glow-soft);
 }
 
 /* =====================================
@@ -868,7 +914,7 @@ section {
 .footer {
     border-top: 1px solid var(--border);
     padding: 28px 0;
-    background: #080808;
+    background: #070510;
 }
 
 .footer-content {
@@ -884,7 +930,7 @@ section {
 }
 
 .back-top {
-    color: var(--orange);
+    color: var(--primary-light);
     font-size: 11px;
 }
 
@@ -927,7 +973,7 @@ section {
    RESPONSIVE
 ===================================== */
 
-@media(max-width: 1050px) {
+@media (max-width: 1050px) {
 
     .nav-links {
         gap: 13px;
@@ -957,7 +1003,7 @@ section {
     }
 }
 
-@media(max-width: 850px) {
+@media (max-width: 850px) {
 
     .menu-btn {
         display: block;
@@ -974,8 +1020,8 @@ section {
         left: 0;
         right: 0;
         padding: 25px 5%;
-        background: #111;
-        border-bottom: 1px solid #333;
+        background: #0f0b1f;
+        border-bottom: 1px solid var(--border);
         flex-direction: column;
         align-items: flex-start;
         gap: 20px;
@@ -1014,7 +1060,7 @@ section {
     }
 }
 
-@media(max-width: 600px) {
+@media (max-width: 600px) {
 
     .container {
         width: 90%;
@@ -1029,35 +1075,38 @@ section {
     }
 
     .hero-visual {
-        width: 270px;
-        height: 270px;
+        width: 290px;
+        height: 290px;
     }
 
     .profile-ring {
-        width: 215px;
-        height: 215px;
+        width: 240px;
+        height: 240px;
+    }
+
+    .profile-inner .profile-image {
+        object-position: center 15%;
     }
 
     .hero-decoration {
-        width: 255px;
-        height: 255px;
+        width: 275px;
+        height: 275px;
     }
 
+    /* Badges face mela varaama odhukkidum */
     .floating-tech {
-        font-size: 9px;
-        padding: 10px;
+        font-size: 10px;
+        padding: 8px 11px;
     }
 
     .tech-one {
-        right: -10px;
+        top: 0;
+        right: -8px;
     }
 
     .tech-two {
-        left: -10px;
-    }
-
-    .hero-stats {
-        gap: 20px;
+        bottom: 0;
+        left: -8px;
     }
 
     .skills-grid,
@@ -1109,114 +1158,12 @@ section {
 
 /* REDUCED MOTION */
 
-@media(prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) {
     *,
     *::before,
     *::after {
         scroll-behavior: auto !important;
         animation-duration: 0.01ms !important;
         transition-duration: 0.01ms !important;
-    }
-}
-
-/* =====================================
-   ROUND PROFILE IMAGE - FIXED
-===================================== */
-
-.profile-ring {
-    width: 310px;
-    height: 310px;
-    padding: 10px;
-    border-radius: 50%;
-    background: linear-gradient(
-        135deg,
-        var(--orange),
-        #692700,
-        #1b1b1b
-    );
-    box-shadow: 0 0 70px #ff762826;
-    animation: float 5s ease-in-out infinite;
-}
-
-.profile-inner {
-    width: 100%;
-    height: 100%;
-    border-radius: 50%;
-    background: #1a1a1a;
-    overflow: hidden;
-    display: grid;
-    place-items: center;
-}
-
-.profile-inner .profile-image {
-    display: block;
-    width: 100%;
-    height: 100%;
-    border-radius: 50%;
-    object-fit: cover;
-    object-position: center;
-    border: none;
-}
-
-.profile-fallback {
-    display: none;
-}
-.profile-image {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 50%;
-    display: block;
-}
-/* Face crop aagaama irukka */
-.profile-image {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 20%;
-    display: block;
-}
-
-.profile-ring {
-    aspect-ratio: 1 / 1;
-}
-
-/* Tablet */
-@media (max-width: 992px) {
-    .hero-visual {
-        margin: 40px auto 0;
-    }
-
-    .profile-ring {
-        width: 320px;
-        height: 320px;
-    }
-}
-
-/* Phone */
-@media (max-width: 576px) {
-    .profile-ring {
-        width: 260px;
-        height: 260px;
-    }
-
-    .profile-image {
-        object-position: center 15%;
-    }
-
-    /* Badges face mela varaama odhukkidum */
-    .floating-tech {
-        font-size: 12px;
-        padding: 8px 12px;
-    }
-
-    .tech-one {
-        top: -10px;
-        right: -10px;
-    }
-
-    .tech-two {
-        bottom: -10px;
-        left: -10px;
     }
 }
